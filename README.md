@@ -1,22 +1,23 @@
-# ⚡ Cleyton Rodrigues Soares | Senior Software Engineer Portfolio
+# Cleyton Rodrigues Soares | Senior Software Engineer Portfolio
 
-This repository contains the source code for my personal software engineering portfolio. The project was designed with a minimal, dark-themed, and production-ready UI to showcase architecture designs, technical expertise, and high-scale backend integration cases.
+Source code for my personal portfolio: [cleytonrs.github.io/portfolio](https://cleytonrs.github.io/portfolio/).
 
-## 🛠️ Tech Stack & Concepts
+It's a single static page that presents anonymized case studies from my work, my open-source projects, my technical stack and a downloadable résumé.
 
-* **Architecture & UI:** Clean HTML5, Semantic CSS, and responsive layout driven by Tailwind CSS.
-* **Core Focus Displayed:** High-volume data streaming, Event-Driven Architecture, Cloud-Native ecosystems, and API integration.
-* **Methodologies:** Mobile-first approach, fully responsive layouts, performance optimization, and SEO-friendly single-page architecture.
+## 🛠️ Tech Stack
 
-## 🚀 Key Features
+* **UI:** HTML5 and Tailwind CSS (via CDN), with a responsive, mobile-first layout.
+* **Hosting:** GitHub Pages.
 
-* **Engineering Showcase:** Deep dive into enterprise integration engine architectures with key performance metrics.
-* **Interactive Skills Chart:** Visual representation of technical proficiencies and framework mastery.
-* **Global Mindset Section:** Professional bio, mentorship focus, and downloadable resume optimized for international applicant tracking systems (ATS).
+## 📂 Sections
+
+* **Engineering Showcase:** Anonymized case studies (an event-driven integration engine processing 3M+ transactions/day, and ERP data synchronization with SQL Server query optimization) plus my open-source [quiz-api](https://github.com/cleytonrs/quiz-api) and [quiz-web](https://github.com/cleytonrs/quiz-web) projects.
+* **Technical Expertise:** Backend, frontend, cloud & DevOps, performance and AI-assisted development.
+* **About & Contact:** Short bio, mentoring experience, remote work setup and a downloadable résumé.
 
 ## 📄 License
 
-This project is open-source and available under the [MIT License](LICENSE). Feel free to use the layout structure as inspiration for your own portfolio.
+This project is available under the [MIT License](LICENSE).
 
 ---
 *Maintained by [Cleyton Rodrigues Soares](https://github.com/cleytonrs)*
