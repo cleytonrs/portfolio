@@ -11,7 +11,7 @@ It's a single static page that presents anonymized case studies from my work, my
 
 ## 📂 Sections
 
-* **Engineering Showcase:** Anonymized case studies (an event-driven integration engine processing 3M+ transactions/day, and ERP data synchronization with SQL Server query optimization) plus my open-source [quiz-api](https://github.com/cleytonrs/quiz-api) and [quiz-web](https://github.com/cleytonrs/quiz-web) projects.
+* **Engineering Showcase:** Anonymized case studies (an event-driven integration engine processing 3M+ transactions/day, and ERP data synchronization with SQL Server query optimization) plus my open-source [quiz-api](https://github.com/cleytonrs/quiz-api) and [quiz-web](https://github.com/cleytonrs/quiz-web) projects ([live demo](https://salmon-island-08ae0690f.3.azurestaticapps.net)).
 * **Technical Expertise:** Backend, frontend, cloud & DevOps, performance and AI-assisted development.
 * **About & Contact:** Short bio, mentoring experience, remote work setup and a downloadable résumé.
 
