@@ -46,19 +46,9 @@
     <header class="fixed top-0 left-0 w-full bg-darkBg/80 backdrop-blur-md z-50 border-b border-gray-800/50">
         <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
             <!-- CRS logo with cloud icon -->
-            
             <a href="#" class="flex items-center gap-3 group">
-                <div class="relative flex items-center justify-center w-12 h-12 rounded-lg bg-azureBlue/10 border border-azureBlue/30 group-hover:border-azureCyan/50 transition-colors">
-                    <!-- SVG cloud adjusted to serve as the perfect frame -->
-                    <svg class="w-10 h-10 text-azureBlue/40 group-hover:text-azureBlue/60 transition-colors" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
-                    </svg>
-                    
-                    <!-- Centered text element with highlighted cyan curly braces and blank CRS -->
-                    <div class="absolute inset-0 flex items-center justify-center text-[11px] font-mono font-bold tracking-wide select-none">
-                        <span class="text-azureCyan">{</span><span class="text-white mx-[1px]">CRS</span><span class="text-azureCyan">}</span>
-                    </div>
-                </div>
+                <!-- CRS cloud logo (assets/crs-logo.png, 328x192, shown at 2x for sharp rendering) -->
+                <img src="assets/crs-logo.png" alt="CRS logo" width="82" height="48" class="h-12 w-auto select-none opacity-90 group-hover:opacity-100 transition-opacity drop-shadow-[0_0_8px_rgba(0,229,255,0.25)]">
                 <div class="flex flex-col">
                     <span class="text-sm font-bold text-white tracking-wide uppercase">Cleyton Rodrigues Soares</span>
                     <span class="text-[11px] text-gray-400">Senior Software Engineer</span>
@@ -301,6 +291,7 @@
                                 <li class="flex items-center gap-2 hover:text-white transition-colors truncate"><span class="text-gray-600 font-mono text-[10px]">➔</span> Kubernetes Resource Tuning</li>
                                 <li class="flex items-center gap-2 hover:text-white transition-colors truncate"><span class="text-gray-600 font-mono text-[10px]">➔</span> Kiro</li>
                                 <li class="flex items-center gap-2 hover:text-white transition-colors truncate"><span class="text-gray-600 font-mono text-[10px]">➔</span> GitHub Copilot</li>
+                                <li class="flex items-center gap-2 hover:text-white transition-colors truncate"><span class="text-gray-600 font-mono text-[10px]">➔</span> Claude</li>
                             </ul>
                         </div>
 
@@ -338,7 +329,7 @@
                     </div>
                     <div>
                         <h5 class="font-semibold text-white mb-1">AI-Assisted Development</h5>
-                        <p class="text-gray-400">I use Kiro and GitHub Copilot daily to speed up delivery, keeping code review and automated tests as the quality bar.</p>
+                        <p class="text-gray-400">I use Kiro and GitHub Copilot daily, plus Claude, to speed up delivery, keeping code review and automated tests as the quality bar.</p>
                     </div>
                 </div>
             </div>
